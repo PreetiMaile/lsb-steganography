@@ -28,7 +28,7 @@ A modular command-line **Least Significant Bit (LSB) Image Steganography** tool 
 
 ## 1. Project Title
 
-**LSB Image Steganography (C11 CLI)** — BMP Bit-Level Data Embedding & Extraction (`lsb-steganography-c`)
+**LSB Image Steganography (C11 CLI)** — BMP Bit-Level Data Embedding & Extraction (`lsb-steganography`)
 
 ---
 
@@ -147,7 +147,7 @@ sequenceDiagram
 ## 7. Project Folder Structure
 
 ```text
-lsb-steganography-c/
+lsb-steganography/
 ├── .gitignore                          # Excludes compiled binaries, object files, IDE/OS metadata
 ├── CHANGELOG.md                        # Version history and bug-fix summary
 ├── CONTRIBUTING.md                     # Build, test, and PR guidelines
@@ -191,7 +191,7 @@ lsb-steganography-c/
 1. **Clone the repository**:
    ```bash
    git clone <repository-url>
-   cd lsb-steganography-c
+   cd lsb-steganography
    ```
 
 2. **Compile the executable**:
